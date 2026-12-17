@@ -1,6 +1,6 @@
 [project]
 name = "mcp-headline-sentiment"
-version = "0.0.1"
+version = "0.1.0"
 description = "MCP server that scores news headlines with FinBERT through ONNX Runtime (DirectML on Windows GPUs, CPU elsewhere)."
 license = "MIT"
 license-files = ["LICENSE"]
