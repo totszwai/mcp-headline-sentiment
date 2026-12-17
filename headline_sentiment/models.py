@@ -11,6 +11,9 @@ from pathlib import Path
 
 import numpy as np
 
+# Without Windows Developer Mode, HF copies files instead of symlinking; that's fine, so hide the warning.
+os.environ.setdefault("HF_HUB_DISABLE_SYMLINKS_WARNING", "1")
+
 MAX_HEADLINES = 2000
 MAX_TOKENS = 64
 DEFAULT_BATCH = 128
